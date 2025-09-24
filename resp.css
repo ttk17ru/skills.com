@@ -1,0 +1,39 @@
+/* small phones, large phones */
+@media (min-width: 480px) {
+	.p-con {
+		display: inline-block;
+		margin-top: 20px;
+		margin-left: 20px;
+		font-size: 16px;
+	}
+}
+
+/* tablets */
+@media (min-width: 768px) {
+	.p-con {
+		display: inline-block;
+		margin-top: 20px;
+		margin-left: 20px;
+		font-size: 16px;
+	}
+}
+
+/* laptops */
+@media (min-width: 1024px) {
+	.p-con {
+		display: inline-block;
+		margin-top: 20px;
+		margin-left: 20px;
+		font-size: 16px;
+	}
+}
+
+/* desktops */
+@media (min-width: 1200px) {
+	.p-con {
+		display: inline-block;
+		margin-top: 20px;
+		margin-left: 20px;
+		font-size: 16px;
+	}
+}
