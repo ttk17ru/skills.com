@@ -1,6 +1,6 @@
 # skills.com
 ---
-## There are my skills.
+## These are my skills.
 ---
 This is simple responsive web page.
 
